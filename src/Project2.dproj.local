@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2017/12/18 13.00.00.000.956,=C:\Users\Nudra Pradivta\Documents\Embarcadero\Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>2018/02/14 11.00.00.000.222,=C:\Users\Nudra Pradivta\Documents\Embarcadero\Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>2018/11/13 14.00.00.000.177,E:\Tugas\semester 7\ASN\Program\Tugas 3\Unit2.dfm=C:\Users\Nudra Pradivta\Documents\Embarcadero\Studio\Projects\Unit2.dfm</Transaction>
+    <Transaction>2018/11/13 14.00.00.000.177,E:\Tugas\semester 7\ASN\Program\Tugas 3\Unit2.pas=C:\Users\Nudra Pradivta\Documents\Embarcadero\Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>2018/11/13 14.00.00.000.485,=C:\Users\Nudra Pradivta\Documents\Embarcadero\Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>2018/11/13 14.00.00.000.472,E:\Tugas\semester 7\ASN\Program\Tugas 3\Project2.dproj=C:\Users\Nudra Pradivta\Documents\Embarcadero\Studio\Projects\Project2.dproj</Transaction>
+    <Transaction>2018/12/30 21.00.00.000.189,=E:\Tugas\semester 7\ASN\Program\Tugas 3\Unit3.pas</Transaction>
+    <Transaction>2018/12/30 21.00.00.000.243,=E:\Tugas\semester 7\ASN\Program\Tugas 3\Unit1.pas</Transaction>
+    <Transaction>2018/12/30 21.00.00.000.835,E:\Tugas\semester 7\ASN\Program\Tugas 3\Unit1.pas=</Transaction>
+    <Transaction>2018/12/30 22.00.00.000.846,=E:\Tugas\semester 7\ASN\Program\Tugas 3\Unit4.pas</Transaction>
+    <Transaction>2018/12/31 00.00.00.000.174,=E:\Tugas\semester 7\ASN\Program\Tugas 3\Unit5.pas</Transaction>
+    <Transaction>2019/06/10 11.00.00.000.041,D:\ITS\SEM 6\ASN BISMILLAH YA ALLAH\REFERENSI\Program\Program\Unit4.dfm=D:\ITS\SEM 6\ASN BISMILLAH YA ALLAH\COBA\COG REVISI 7\Unit4.dfm</Transaction>
+    <Transaction>2019/06/10 11.00.00.000.246,D:\ITS\SEM 6\ASN BISMILLAH YA ALLAH\REFERENSI\Program\Program\Unit2.dfm=D:\ITS\SEM 6\ASN BISMILLAH YA ALLAH\COBA\COG REVISI 7\Unit2.dfm</Transaction>
+    <Transaction>2019/06/10 11.00.00.000.246,D:\ITS\SEM 6\ASN BISMILLAH YA ALLAH\REFERENSI\Program\Program\Unit2.pas=D:\ITS\SEM 6\ASN BISMILLAH YA ALLAH\COBA\COG REVISI 7\Unit2.pas</Transaction>
+    <Transaction>2019/06/10 11.00.00.000.000,D:\ITS\SEM 6\ASN BISMILLAH YA ALLAH\REFERENSI\Program\Program\Project2.dproj=D:\ITS\SEM 6\ASN BISMILLAH YA ALLAH\COBA\COG REVISI 7\Project2.dproj</Transaction>
+    <Transaction>2019/06/10 11.00.00.000.685,D:\ITS\SEM 6\ASN BISMILLAH YA ALLAH\REFERENSI\Program\Program\Unit3.pas=D:\ITS\SEM 6\ASN BISMILLAH YA ALLAH\COBA\COG REVISI 7\Unit3.pas</Transaction>
+    <Transaction>2019/06/10 11.00.00.000.685,D:\ITS\SEM 6\ASN BISMILLAH YA ALLAH\REFERENSI\Program\Program\Unit3.dfm=D:\ITS\SEM 6\ASN BISMILLAH YA ALLAH\COBA\COG REVISI 7\Unit3.dfm</Transaction>
+    <Transaction>2019/06/10 11.00.00.000.041,D:\ITS\SEM 6\ASN BISMILLAH YA ALLAH\REFERENSI\Program\Program\Unit4.pas=D:\ITS\SEM 6\ASN BISMILLAH YA ALLAH\COBA\COG REVISI 7\Unit4.pas</Transaction>
+    <Transaction>2019/06/10 12.00.00.000.206,D:\ITS\SEM 6\ASN BISMILLAH YA ALLAH\REFERENSI\Program\Program\Unit5.dfm=D:\ITS\SEM 6\ASN BISMILLAH YA ALLAH\COBA\COG REVISI 7\Unit5.dfm</Transaction>
+    <Transaction>2019/06/10 12.00.00.000.206,D:\ITS\SEM 6\ASN BISMILLAH YA ALLAH\REFERENSI\Program\Program\Unit5.pas=D:\ITS\SEM 6\ASN BISMILLAH YA ALLAH\COBA\COG REVISI 7\Unit5.pas</Transaction>
+  </Transactions>
+	<ActiveMobileDevice>
+		<NoProfile iOSSimulator="iPhone5"/>
+	</ActiveMobileDevice>
+</BorlandProject>
